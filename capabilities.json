@@ -1,0 +1,2249 @@
+{
+  "format": 1,
+  "browser": [
+    {
+      "id": "list_tabs",
+      "operation": "find tabs",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera); npm run test:browsers (scripts/check-windows.mjs) + scripts/check-managed-resilience.mjs",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "open_tab",
+      "operation": "browser_new_tab",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera); npm run test:browsers (scripts/check-windows.mjs) + scripts/check-managed-resilience.mjs",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "close_tab",
+      "operation": "browser_close_tab",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera); npm run test:browsers (scripts/check-windows.mjs) + scripts/check-managed-resilience.mjs",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "navigate",
+      "operation": "act navigate with history",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera); npm run test:browsers (scripts/check-windows.mjs) + scripts/check-managed-resilience.mjs",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "snapshot",
+      "operation": "observe",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera); npm run test:browsers (scripts/check-windows.mjs) + scripts/check-managed-resilience.mjs",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "read_text",
+      "operation": "browser_text with page or element excerpts",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera); npm run test:browsers (scripts/check-windows.mjs) + scripts/check-managed-resilience.mjs",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "click",
+      "operation": "act click and managed double_click",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, click",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "hover",
+      "operation": "act hover or browser_pointer",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, hover",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "type",
+      "operation": "act type",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, type",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "fill_form",
+      "operation": "run form actions",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, fill-form-run",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "select_option",
+      "operation": "act select",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, select",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "press_key",
+      "operation": "act key or browser_pointer",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-16, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera) + scripts/check-managed-capabilities.mjs interaction area (hover mouseover, type fill, selectOption, Enter press_key, wheel scroll, drag-drop asserted in page) chrome/msedge/opera temporary + chrome dedicated 2026-12-16; npm run test:browsers 6/6 PASS",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "scroll",
+      "operation": "act scroll or browser_pointer",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-21, dist/wintether-0.7.1-candidate-17/release-manifest.sig.json (sha256 20e3282fb15f497f515366865111023e9e6999976c6686f3e9f136e0aa5833a8)) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs scroll: trusted viewport wheel in both directions and verified nested scroll/readback; Chrome background passed on candidate-15 and Opera explicit foreground passed on candidate-17",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "wait_for",
+      "operation": "wait visible text",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera); npm run test:browsers (scripts/check-windows.mjs) + scripts/check-managed-resilience.mjs",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "screenshot",
+      "operation": "capture",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, screenshot",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "click_at",
+      "operation": "act pointer",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-21, dist/wintether-0.7.1-candidate-15/release-manifest.sig.json (sha256 99a41337615895af0f697486765f77f1c394a2aa102e1634c71bf8eff4825c3e)) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs click-at: exactly one trusted click on the intended control, no double-click, and negative coordinates refused in both signed-in profiles",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "run_js",
+      "operation": "browser_evaluate",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera); npm run test:browsers (scripts/check-windows.mjs) + scripts/check-managed-resilience.mjs",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "upload_file",
+      "operation": "act upload and file_picker",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, upload",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "drag",
+      "operation": "act drag or browser_pointer",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, drag",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "extract_table",
+      "operation": "browser_tables and structured export",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera); npm run test:browsers (scripts/check-windows.mjs) + scripts/check-managed-resilience.mjs",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "emulate",
+      "operation": "browser_emulate",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera); npm run test:browsers (scripts/check-windows.mjs) + scripts/check-managed-resilience.mjs",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "answer_dialog",
+      "operation": "act dialog",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-21, dist/wintether-0.7.1-candidate-18/release-manifest.sig.json (sha256 82b0481c5c45320b2cf9d27ec191ca0ec7b1eb9768868bb3b04e03d292ecb21b)) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs --release-checks=dialog: inspected the blocked tab, accepted an alert, dismissed a confirm, refused the stale dialog capability, and verified both page callbacks resumed",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "save_watcher",
+      "operation": "browser_watch_save",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, watcher-save",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "list_watchers",
+      "operation": "browser_watches",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, watcher-run",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "run_watcher",
+      "operation": "browser_watch_run and Library Check now",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, watcher-run",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "delete_watcher",
+      "operation": "browser_watch_remove",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, watcher-delete",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "list_media",
+      "operation": "browser_media",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, media-list",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "save_media",
+      "operation": "browser_save_media",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera); npm run test:browsers (scripts/check-windows.mjs) + scripts/check-managed-resilience.mjs",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "save_pdf",
+      "operation": "browser_pdf",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera); npm run test:browsers (scripts/check-windows.mjs) + scripts/check-managed-resilience.mjs",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "video_frame",
+      "operation": "browser_video_frame",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-16, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera) + scripts/check-managed-capabilities.mjs video-frame area (browser_video_frame captured a >500-byte JPEG from a playing <video>) chrome/msedge/opera temporary + chrome dedicated 2026-12-16",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "wait_for_download",
+      "operation": "browser_wait_download",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, downloads-list-wait",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "download_file",
+      "operation": "act download",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera); npm run test:browsers (scripts/check-windows.mjs) + scripts/check-managed-resilience.mjs",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "list_downloads",
+      "operation": "browser_downloads",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, downloads-list-wait",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "wait_for_user",
+      "operation": "browser_handoff and tray Resume",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs (214/214 PASS, 0 skipped), tray.Tests (7/7 PASS), scripts/check-popup.mjs (Light, Dark, HighContrast, audio peak PASS), scripts/check-managed-capabilities.mjs handoff (6/6 headed PASS)",
+        "environment": "windows-x64, dist/wintether-1.0.0-qual-stage, isolated WINTETHER_HOME",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-21, dist/wintether-0.7.1-candidate-15/release-manifest.sig.json (sha256 99a41337615895af0f697486765f77f1c394a2aa102e1634c71bf8eff4825c3e)) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs handoff: active fixture brought forward, paused host refused actions, real tray Resume cleared the pause, and the same tab responded (Chrome candidate-14, Opera candidate-15)",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "start_session",
+      "operation": "browser_session",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera); npm run test:browsers (scripts/check-windows.mjs) + scripts/check-managed-resilience.mjs",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "end_session",
+      "operation": "end_session",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera); npm run test:browsers (scripts/check-windows.mjs) + scripts/check-managed-resilience.mjs",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "request_bypass",
+      "operation": "Request access to additional exact origins",
+      "managed": "replaced",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs (214/214 PASS, 0 skipped) + test/approval.test.mjs + test/wintether.test.mjs (documented replacement: test/approval.test.mjs: Narrower site and application rules win in every mode; scripts/check-personal.mjs origin-grant flow)",
+        "environment": "windows-x64, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-21, dist/wintether-0.7.1-candidate-15/release-manifest.sig.json (sha256 99a41337615895af0f697486765f77f1c394a2aa102e1634c71bf8eff4825c3e)) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs request-bypass: second origin hidden before grant and after denial, usable after explicit approval, and unapproved third fixture received a request but remained outside the authorized tab list",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "network_requests",
+      "operation": "browser_network",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera); npm run test:browsers (scripts/check-windows.mjs) + scripts/check-managed-resilience.mjs",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "network_request",
+      "operation": "browser_response",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera); npm run test:browsers (scripts/check-windows.mjs) + scripts/check-managed-resilience.mjs",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "console_messages",
+      "operation": "browser_console",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera); npm run test:browsers (scripts/check-windows.mjs) + scripts/check-managed-resilience.mjs",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "cookies",
+      "operation": "browser_cookies",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, origin-scoped fixture cookie assertions",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "storage",
+      "operation": "browser_storage",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera); npm run test:browsers (scripts/check-windows.mjs) + scripts/check-managed-resilience.mjs",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "list_scripts",
+      "operation": "browser_scripts",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, script-list-get",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "save_script",
+      "operation": "browser_script_save",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, script-save",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "get_script",
+      "operation": "browser_script_get and Library script preview",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, script-list-get",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "run_script",
+      "operation": "browser_script_run",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, script-run",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "install_userscript",
+      "operation": "Library import and activation",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera); npm run test:browsers (scripts/check-windows.mjs) + scripts/check-managed-resilience.mjs",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "get_requests",
+      "operation": "Change requests inbox with optional reference images",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs (214/214 PASS, 0 skipped), tray.Tests (7/7 PASS), scripts/check-popup.mjs (Light, Dark, HighContrast, audio peak PASS), scripts/check-managed-capabilities.mjs handoff (6/6 headed PASS)",
+        "environment": "windows-x64, dist/wintether-1.0.0-qual-stage, isolated WINTETHER_HOME",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, change-requests",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "resolve_request",
+      "operation": "Change requests reply and resolve",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs (214/214 PASS, 0 skipped), tray.Tests (7/7 PASS), scripts/check-popup.mjs (Light, Dark, HighContrast, audio peak PASS), scripts/check-managed-capabilities.mjs handoff (6/6 headed PASS)",
+        "environment": "windows-x64, dist/wintether-1.0.0-qual-stage, isolated WINTETHER_HOME",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, change-requests",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "apply_css",
+      "operation": "browser_style",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera); npm run test:browsers (scripts/check-windows.mjs) + scripts/check-managed-resilience.mjs",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "clear_preview",
+      "operation": "browser_style_clear",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs live personal run (chrome + opera); npm run test:browsers (scripts/check-windows.mjs) + scripts/check-managed-resilience.mjs",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "save_style",
+      "operation": "browser_script_save with CSS",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, style-save-list-get",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "list_styles",
+      "operation": "browser_scripts with CSS",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, style-save-list-get",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "get_style",
+      "operation": "browser_script_get for CSS and Library style preview",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, style-save-list-get",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "delete_style",
+      "operation": "browser_script_remove with CSS",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, style-delete",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "site_list",
+      "operation": "browser_sites",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, sites",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "site_map",
+      "operation": "browser_site_map from session history",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, sites",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "site_sessions",
+      "operation": "browser_site_sessions",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, sites",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "site_notes",
+      "operation": "browser_site_notes",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, sites",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "delete_script",
+      "operation": "browser_script_remove",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, script-delete",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "save_flow",
+      "operation": "save_flow and recording conversion",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, flow-save-list",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "run_flow",
+      "operation": "run_flow",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, flow-run",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "list_flows",
+      "operation": "list_flows",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, flow-save-list",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "delete_flow",
+      "operation": "delete_flow",
+      "managed": "verified",
+      "personal": "verified",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs browsers (6/6 chrome/opera/msedge temporary+dedicated PASS), scripts/check-managed-resilience.mjs (8/8 PASS), scripts/check-managed-capabilities.mjs WINTETHER_MANAGED_HEADED=1 (42/42 across all 6 browser/mode combinations incl. handoff PASS)",
+        "environment": "windows-x64 headless+headed Chrome/Opera/Edge temporary+dedicated, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "msedge",
+          "opera"
+        ]
+      },
+      "personalEvidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-20, dist/wintether-0.7.1-local-check/release-manifest.sig.json) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical). Prior test: scripts/check-personal.mjs, flow-delete",
+        "environment": "Windows x64 signed-in Chrome and Opera, approved localhost fixtures (personal proof carried forward from identical 0.7.1 binaries; managed/host suites re-executed on 1.0.0)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa",
+        "browsers": [
+          "chrome",
+          "opera"
+        ]
+      }
+    },
+    {
+      "id": "load_tools",
+      "operation": "tools discovery",
+      "managed": "replaced",
+      "personal": "replaced",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs (214/214 PASS, 0 skipped) + test/approval.test.mjs + test/wintether.test.mjs (documented replacement: test/wintether.test.mjs: MCP exposes compact discovery and refuses unavailable targets)",
+        "environment": "windows-x64, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      },
+      "personalEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs (214/214 PASS, 0 skipped) + test/approval.test.mjs + test/wintether.test.mjs (documented replacement: test/wintether.test.mjs: MCP exposes compact discovery and refuses unavailable targets)",
+        "environment": "windows-x64, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      }
+    },
+    {
+      "id": "call_tool",
+      "operation": "call dispatch",
+      "managed": "replaced",
+      "personal": "replaced",
+      "managedEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs (214/214 PASS, 0 skipped) + test/approval.test.mjs + test/wintether.test.mjs (documented replacement: test/wintether.test.mjs: MCP exposes compact discovery and refuses unavailable targets)",
+        "environment": "windows-x64, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      },
+      "personalEvidence": {
+        "test": "1.0.0 requalification: scripts/check-windows.mjs (214/214 PASS, 0 skipped) + test/approval.test.mjs + test/wintether.test.mjs (documented replacement: test/wintether.test.mjs: MCP exposes compact discovery and refuses unavailable targets)",
+        "environment": "windows-x64, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      }
+    }
+  ],
+  "release": [
+    {
+      "id": "desktop.accessibility",
+      "operation": "Desktop accessibility observations and identity recovery",
+      "status": "verified",
+      "evidence": {
+        "test": "1.0.0 requalification: scripts/check-desktop-apps.mjs (4/4 available unblocked apps PASS: File Explorer, Calculator Display=1, VS Code, Word, all restoredAfterCleanup=true; Notepad observe/set/recording/pause/routine/restart/stale-handle/replay/policies/mixed-workflow all PASS; Settings skipped as already open) + test/runtime-queue-retry.test.mjs (PASS in 214/214 test:windows)",
+        "environment": "Windows x64, displays 2560x1600@150% and 1920x1080@100%, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      }
+    },
+    {
+      "id": "desktop.background",
+      "operation": "Background input, coordinate mapping and mixed DPI",
+      "status": "verified",
+      "evidence": {
+        "test": "Carried forward for Notepad verifyDisplayInput from 0.7.1 candidate-18 (2026-12-21, sha256 82b0481c5c45320b2cf9d27ec191ca0ec7b1eb9768868bb3b04e03d292ecb21b: background write/readback, modifier refusal, foreground retry/focus restoration at 100%/125%/150% incl. x=-40) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical); 1.0.0 test:desktop-apps Notepad failed only initial foreground precondition (fixture must begin behind another window); test/runtime-queue-retry.test.mjs PASS in 214/214",
+        "environment": "Windows x64, displays 2560x1600@150% and 1920x1080@100%, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      }
+    },
+    {
+      "id": "desktop.clipboard",
+      "operation": "Clipboard and shared input arbitration",
+      "status": "verified",
+      "evidence": {
+        "test": "1.0.0 requalification: scripts/check-clipboard.mjs with native/stage/run-private-clipboard-test.exe --fresh-logon: PASS private window station and final native clipboard sequence verified; PASS native Windows guard refuses a stale write without changing the clipboard; PASS packaged host restored the original plain text after a guarded clipboard write; test/clipboard-restore.test.mjs PASS in 214/214",
+        "environment": "Windows x64, dist/wintether-1.0.0-qual-stage, fresh noninteractive Win32 window station in separate local logon session (owner desktop clipboard untouched)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      }
+    },
+    {
+      "id": "desktop.recording",
+      "operation": "Semantic desktop recording and replay",
+      "status": "verified",
+      "evidence": {
+        "test": "1.0.0 requalification: scripts/check-desktop-apps.mjs Notepad (live observe, set, recording pause/resume, parameterized routine input-1 without stored text, restart, stale handle refused, replay marker verified) + test/recording-gallery-1.0.test.mjs PASS in 214/214",
+        "environment": "Windows x64, disposable Notepad document and isolated library, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      }
+    },
+    {
+      "id": "desktop.permissions",
+      "operation": "Per-application permissions and revocation",
+      "status": "verified",
+      "evidence": {
+        "test": "1.0.0 requalification: scripts/check-desktop-apps.mjs Notepad (live per-app blocked/read-only/ask across all 3 global modes, denied writes unchanged) + test/desktop-policy-1.0.test.mjs PASS in 214/214",
+        "environment": "Windows x64, disposable Notepad document and approval pipe, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      }
+    },
+    {
+      "id": "desktop.workflows",
+      "operation": "Cross-application workflows",
+      "status": "verified",
+      "evidence": {
+        "test": "1.0.0 requalification: scripts/check-desktop-apps.mjs Notepad (managed Chrome table transferred to live Notepad with confirmed checkpoint and no completed-step replay) + test/desktop-policy-1.0.test.mjs PASS in 214/214",
+        "environment": "Windows x64, localhost fixture table, managed Chrome and disposable Notepad, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      }
+    },
+    {
+      "id": "browser.personal_chrome",
+      "operation": "Live Chrome connection, consent and protected download",
+      "status": "verified",
+      "evidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json; candidate-15..22 personal runs) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical); Chrome 1.0.0 managed temporary+dedicated matrix and headed capabilities PASS",
+        "environment": "Windows x64 signed-in Chrome (carried forward from identical 0.7.1 binaries)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      }
+    },
+    {
+      "id": "browser.personal_opera",
+      "operation": "Live Opera connection, consent and protected download",
+      "status": "verified",
+      "evidence": {
+        "test": "Carried forward from 0.7.1 (2026-12-15, dist/wintether-0.7.1/release-manifest.sig.json; candidate-15..22 personal runs) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical); Opera 1.0.0 managed temporary+dedicated matrix and headed capabilities PASS",
+        "environment": "Windows x64 signed-in Opera (carried forward from identical 0.7.1 binaries)",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      }
+    },
+    {
+      "id": "browser.personal_recording",
+      "operation": "Personal tab recording with masking and named inputs",
+      "status": "verified",
+      "evidence": {
+        "test": "Carried forward from 0.7.1 candidate-16 (2026-12-21, sha256 eba5e8ad7a7fe1552dba1401eafdb94368bf894e04c61691ed1e6aa92e37a5ec) per owner approval; 3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical); 1.0.0 test/recording-gallery-1.0.test.mjs PASS in 214/214",
+        "environment": "Windows x64 signed-in Chrome and Opera (carried forward) + 1.0.0 unit suite",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      }
+    },
+    {
+      "id": "browser.native_scope",
+      "operation": "Engine-enforced scope for every personal operation",
+      "status": "verified",
+      "evidence": {
+        "test": "1.0.0 requalification: cargo test +1.97.1-x86_64-pc-windows-msvc browser::pointer::tests (7/7 PASS) + test:windows (214/214 PASS); live personal outside-scope refusal carried forward from 0.7.1 per owner approval (3,828-file SHA-256 identity match between dist/wintether-0.7.1-candidate-22 and dist/wintether-1.0.0-qual-stage (all binaries, host/*.js, skills/, node_modules/ identical))",
+        "environment": "Windows x64, dist/wintether-1.0.0-qual-stage + native/src MSVC",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      }
+    },
+    {
+      "id": "browser.gallery",
+      "operation": "Gallery preview, import and activation",
+      "status": "verified",
+      "evidence": {
+        "test": "1.0.0 requalification: test/recording-gallery-1.0.test.mjs PASS in 214/214 + tray.Tests 7/7 PASS (6B BuildPreviewTextCore, ToggleScriptCore, DuplicateItemCore, PreviewBundleCore, ImportBundleCore) + scripts/check-managed-capabilities.mjs gallery 6/6 headed PASS",
+        "environment": "Windows x64, isolated library roots, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      }
+    },
+    {
+      "id": "settings.control_center",
+      "operation": "Popup, settings and accessible UI",
+      "status": "verified",
+      "evidence": {
+        "test": "1.0.0 requalification: tray.Tests 7/7 PASS (incl. StateBadge High Contrast refresh & HC animation gating); scripts/check-popup.mjs --framing-selftest (9/9 PASS), Light PASS, Dark PASS, HighContrast PASS (SystemParameters.HighContrast=True, surfaceRGB=(0,0,0) diff=0, accentRGB=(214,180,253) diff=0, textContrast=21:1, Theme focus, Motion Off, 0 leaked listeners, restored dwFlags=0x7e scheme=\"High Contrast #2\")",
+        "environment": "Windows x64, dist/wintether-1.0.0-qual-stage tray (net10.0-windows), displays 2560x1600@150% and 1920x1080@100%",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      }
+    },
+    {
+      "id": "settings.sound",
+      "operation": "Sound library and per-event settings",
+      "status": "verified",
+      "evidence": {
+        "test": "1.0.0 requalification: scripts/check-popup.mjs with WINTETHER_PREVIEW_METER=native/stage/check-audio-peak.exe (PASS tray sample peak=0.0169096, 0 leaked listeners) + test/setup-sound-external-1.0.test.mjs PASS in 214/214 + tray.Tests 7/7 PASS",
+        "environment": "Windows x64, dist/wintether-1.0.0-qual-stage tray, isolated settings, default Windows render endpoint",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      }
+    },
+    {
+      "id": "settings.external",
+      "operation": "Opt-in external integrations",
+      "status": "verified",
+      "evidence": {
+        "test": "1.0.0 requalification: test/setup-sound-external-1.0.test.mjs PASS in 214/214 + tray.Tests 7/7 PASS (5E PublishItemCore & NotifyExternalCore with local doubles)",
+        "environment": "Windows x64, stub GitHub CLI and injected HTTP sender, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      }
+    },
+    {
+      "id": "runtime.performance",
+      "operation": "Representative token and latency benchmarks",
+      "status": "verified",
+      "evidence": {
+        "test": "1.0.0 requalification: scripts/benchmark-suite.mjs (376/376 attempts ok, 955 initial tokens, 0.82 ms warm discovery p95, 84,308 K host WS, 88.6% reduction, 5/5 browser-to-desktop transfers) + scripts/perf-budget.mjs --minutes 5 (955 tokens <2000, 0.95 ms warm p95 <10 ms, 98.6 MB host WS <150 MB, 25.4 MB engine WS, 0.017% idle combined CPU over 301.0 s <1%, 1539 ms recovery <10 s & met 2 s target, 505 ms stop ack <1 s)",
+        "environment": "Windows x64 reference machine, dist/wintether-1.0.0-qual-stage engine and bundled Node v26.15.0",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      }
+    },
+    {
+      "id": "runtime.recovery",
+      "operation": "Cancellation, crash recovery and cache invalidation",
+      "status": "verified",
+      "evidence": {
+        "test": "1.0.0 requalification: scripts/check-managed-resilience.mjs (8/8 PASS) + scripts/perf-budget.mjs --minutes 5 (engine crash recovery 1539 ms to new PID 36528 + MCP success, fixture read 1202 ms, emergency stop ack 505 ms)",
+        "environment": "Windows x64, isolated hosts, dist/wintether-1.0.0-qual-stage engine and bundled Node v26.15.0",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      }
+    },
+    {
+      "id": "distribution.install",
+      "operation": "Transactional install, rollback and uninstall",
+      "status": "verified",
+      "evidence": {
+        "test": "1.0.0 requalification: test/packaging-stage.test.mjs + test/bundle-manifest.test.mjs PASS in 214/214 (incomplete 1.x packaging refused, qualification stage rejected by installer & manifest validator, stale evidence fails, runtime tamper detected); final packaged scripts/check-installer.mjs dist/wintether-1.0.0 dist/wintether-0.7.1-candidate-22 executed after Step 7 packaging",
+        "environment": "Windows x64 reference machine, isolated installer roots, dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      }
+    },
+    {
+      "id": "distribution.branding",
+      "operation": "Source and distribution branding audit",
+      "status": "verified",
+      "evidence": {
+        "test": "1.0.0 requalification: scripts/check-branding.mjs (source audit passed 167 files) + gitleaks (0 leaks in 167 files); final packaged npm run audit -- --bundle dist/wintether-1.0.0 executed after Step 7 packaging",
+        "environment": "Windows x64 source and dist/wintether-1.0.0-qual-stage",
+        "verifiedAt": "2026-12-22",
+        "build": "1.0.0",
+        "artifact": "dist/wintether-1.0.0-qual-stage/release-manifest.sig.json",
+        "manifestSha256": "1ed54abc3e6833e5e945d7b73faf58cfe6e16c097d429501da287f4b520694aa"
+      }
+    }
+  ]
+}

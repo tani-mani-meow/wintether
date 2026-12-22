@@ -1,0 +1,29 @@
+node_modules/
+runtime/
+dist/
+*.log
+tray/bin/
+tray/obj/
+tray.Tests/bin/
+tray.Tests/obj/
+native/src/
+native/stage/
+
+# Local compiler objects, dumps, and publish/IDE state
+*.obj
+*.dmp
+*.tmp
+publish/
+**/publish/
+.vs/
+*.user
+*.suo
+
+# Local scratch and developer-only working notes
+scratch/
+.agents/
+.audit/
+.opencode/
+planning/
+prompt.md
+WINTETHER-1.0-*.md

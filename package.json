@@ -1,0 +1,49 @@
+{
+  "name": "wintether",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Windows desktop and extension-free Chromium automation over MCP.",
+  "main": "host/wintether.js",
+  "bin": {
+    "wintether-install": "scripts/install-release.mjs"
+  },
+  "scripts": {
+    "install:windows": "node scripts/install-release.mjs",
+    "test": "node --test test/*.test.mjs",
+    "test:windows": "node scripts/check-windows.mjs",
+    "test:browsers": "node scripts/check-windows.mjs browsers",
+    "test:permissions": "node scripts/check-windows.mjs permissions",
+    "test:recording": "node scripts/check-windows.mjs recording",
+    "test:popup": "node scripts/check-popup.mjs",
+    "test:resilience": "node scripts/check-managed-resilience.mjs",
+    "test:desktop-apps": "node scripts/check-desktop-apps.mjs",
+    "doctor": "node host/wintether.js doctor",
+    "package:windows": "node scripts/package-wintether.mjs",
+    "audit": "node scripts/check-branding.mjs",
+    "features": "node scripts/check-features.mjs --write",
+    "benchmark": "node scripts/benchmark-suite.mjs",
+    "perf:budget": "node scripts/perf-budget.mjs",
+    "test:installer": "node scripts/check-installer.mjs",
+    "verify:local": "node scripts/verify-local.mjs",
+    "verify:release": "node scripts/check-features.mjs --release",
+    "build": "node scripts/build-all.mjs",
+    "build:native": "node scripts/build-all.mjs --native-only",
+    "audit:deps": "npm audit --omit=dev --audit-level=high"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "playwright-core": "1.66.0",
+    "zod": "^4.6.7"
+  },
+  "bin": {
+    "wintether": "host/wintether.js"
+  },
+  "engines": {
+    "node": "^26.15.0"
+  },
+  "devDependencies": {
+    "js-tiktoken": "^1.0.21"
+  }
+}
