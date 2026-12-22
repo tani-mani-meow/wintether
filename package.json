@@ -4,9 +4,6 @@
   "private": true,
   "description": "Windows desktop and extension-free Chromium automation over MCP.",
   "main": "host/wintether.js",
-  "bin": {
-    "wintether-install": "scripts/install-release.mjs"
-  },
   "scripts": {
     "install:windows": "node scripts/install-release.mjs",
     "test": "node --test test/*.test.mjs",
@@ -38,7 +35,8 @@
     "zod": "^4.6.7"
   },
   "bin": {
-    "wintether": "host/wintether.js"
+    "wintether": "host/wintether.js",
+    "wintether-install": "scripts/install-release.mjs"
   },
   "engines": {
     "node": "^26.15.0"
