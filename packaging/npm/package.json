@@ -1,0 +1,31 @@
+{
+  "name": "wintether",
+  "version": "1.0.0",
+  "description": "Install Wintether, a local MCP server for Windows desktop and Chromium automation.",
+  "type": "module",
+  "bin": {
+    "wintether-install": "install-release.mjs"
+  },
+  "files": [
+    "install-release.mjs"
+  ],
+  "os": [
+    "win32"
+  ],
+  "cpu": [
+    "x64"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tani-mani-meow/wintether.git",
+    "directory": "packaging/npm"
+  },
+  "homepage": "https://github.com/tani-mani-meow/wintether",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}
