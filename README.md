@@ -8,13 +8,16 @@ Wintether connects an AI assistant to Windows apps and Chromium tabs through a l
 
 Download the ZIP and its SHA-256 sidecar from [Wintether 1.0.0](https://github.com/tani-mani-meow/wintether/releases/tag/v1.0.0). Compare the sidecar with `Get-FileHash .\Wintether-1.0.0-windows-x64.zip -Algorithm SHA256`, extract the ZIP, and run `install.cmd`. Restart Codex after setup and check the connection with `wintether.cmd doctor`.
 
-The [installer tarball](https://github.com/tani-mani-meow/wintether/releases/download/v1.0.0/wintether-1.0.0.tgz) works with npm or Bun and verifies the release ZIP before running setup.
+The [npm package](https://www.npmjs.com/package/wintether) verifies the release ZIP before running setup. Choose either command.
 
 ```powershell
-npm exec --yes --package=https://github.com/tani-mani-meow/wintether/releases/download/v1.0.0/wintether-1.0.0.tgz -- wintether-install
+npm exec --yes --package=wintether@1.0.0 -- wintether-install
+bunx --package wintether@1.0.0 wintether-install
 ```
 
-For Bun, download the tarball, run `bun install --global .\wintether-1.0.0.tgz`, then run `wintether-install`. Both commands use Node.js 20 or later for setup. The repository's [WinGet manifest](packaging/winget/Wintether.Wintether.yaml) uses the offline setup EXE. Run `winget install --manifest .\packaging\winget\Wintether.Wintether.yaml --interactive` where local manifests are enabled.
+Both commands use Node.js 20 or later. `npm install wintether` adds the installer package to the current npm project. Run the npm command above to start Windows setup.
+
+The repository's [WinGet manifest](packaging/winget/Wintether.Wintether.yaml) uses the offline setup EXE. Run `winget install --manifest .\packaging\winget\Wintether.Wintether.yaml --interactive` where local manifests are enabled.
 
 The release manifest is signed with Ed25519. Wintether's own Windows executables are unsigned under Authenticode and can trigger a SmartScreen prompt. See [verification](VERIFICATION.md) and [recovery](RECOVERY.md) for signing details, client settings, and rollback.
 

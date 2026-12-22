@@ -3,8 +3,8 @@
 Installs the Windows x64 release from GitHub and verifies the ZIP SHA-256 before running setup.
 
 ```powershell
-npx wintether@1.0.0
-bunx wintether@1.0.0
+npm exec --yes --package=wintether@1.0.0 -- wintether-install
+bunx --package wintether@1.0.0 wintether-install
 ```
 
 Node.js 20 or later is required. Restart Codex after setup, then run `wintether.cmd doctor`. For installation options, pass `--help`. See the [Wintether repository](https://github.com/tani-mani-meow/wintether) for the signed release and documentation.
